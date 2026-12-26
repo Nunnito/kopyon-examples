@@ -1,0 +1,2 @@
+kopyon-api>=5.0.0
+httpx>=0.23
